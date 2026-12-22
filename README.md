@@ -1,11 +1,6 @@
-# Rayfins Studio upgrade
+# Raylib 3D modelling software!
 
-This is an update based on the uploaded **Project Rayfins** archive and keeps the existing layout:
-
-- `Header Files/` contains the project headers and the supplied Raylib SDK headers/library.
-- `Source/` contains all C++ source files.
-- `RuntimeCore.h` is the umbrella include for `main.cpp`.
-- Individual `.cpp` files include their own module headers rather than including `RuntimeCore.h`.
+GOOD EVENING or NIGHT LADS!, this is my very first 3d modelling software.
 
 ## Included editor features
 
